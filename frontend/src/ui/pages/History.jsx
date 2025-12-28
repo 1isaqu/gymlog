@@ -1,6 +1,7 @@
 import React from 'react';
 import { useLiveQuery } from 'dexie-react-hooks';
 import { db } from '../../db';
+import { Button } from "../components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "../components/ui/card";
 import { format } from 'date-fns';
 import { ptBR } from 'date-fns/locale';
@@ -109,8 +110,9 @@ export default function History() {
         ))}
 
         {sessions?.length === 0 && (
-          <div className="text-center py-10 text-muted-foreground">
-            Nenhum treino registrado ainda.
+          <div className="text-center py-20 text-muted-foreground flex flex-col items-center justify-center">
+            <p className="text-lg font-medium mb-2">Sem histórico</p>
+            <p>Catalogue treinos para começar a salvar</p>
           </div>
         )}
       </div>

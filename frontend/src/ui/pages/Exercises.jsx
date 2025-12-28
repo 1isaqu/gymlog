@@ -35,7 +35,7 @@ export default function Exercises() {
     try {
       await db.exercises.add({
         name: newExerciseName,
-        muscle: newExerciseMuscle || "Other",
+        muscle: newExerciseMuscle || "Outro",
         created_at: new Date().toISOString()
       });
       toast.success("Exercício adicionado");
@@ -88,14 +88,14 @@ export default function Exercises() {
                     <SelectValue placeholder="Selecionar músculo" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="Legs">Pernas</SelectItem>
-                    <SelectItem value="Chest">Peito</SelectItem>
-                    <SelectItem value="Back">Costas</SelectItem>
-                    <SelectItem value="Shoulders">Ombros</SelectItem>
-                    <SelectItem value="Arms">Braços</SelectItem>
+                    <SelectItem value="Pernas">Pernas</SelectItem>
+                    <SelectItem value="Peito">Peito</SelectItem>
+                    <SelectItem value="Costas">Costas</SelectItem>
+                    <SelectItem value="Ombros">Ombros</SelectItem>
+                    <SelectItem value="Braços">Braços</SelectItem>
                     <SelectItem value="Core">Core</SelectItem>
                     <SelectItem value="Cardio">Cardio</SelectItem>
-                    <SelectItem value="Other">Outro</SelectItem>
+                    <SelectItem value="Outro">Outro</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
